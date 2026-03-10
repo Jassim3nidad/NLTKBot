@@ -1,0 +1,4 @@
+nltk>=3.8
+matplotlib>=3.7
+flask>=3.0
+wordcloud>=1.9

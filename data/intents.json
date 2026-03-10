@@ -1,0 +1,486 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi", "hello", "hey", "good morning", "good afternoon", "good evening",
+        "howdy", "what's up", "sup", "greetings", "hiya", "yo", "heya",
+        "morning", "afternoon", "evening", "hi there", "hey there", "hello there",
+        "helo", "helo there", "hi hi", "hey hey", "wassup", "wazzup"
+      ],
+      "responses": [
+        "Hello! How can I help you today? 😊",
+        "Hey there! What can I do for you?",
+        "Hi! I'm your NLTK-powered chatbot. Ask me anything!",
+        "Hey! Great to see you. What's on your mind?",
+        "Hello! Feel free to ask me anything."
+      ]
+    },
+    {
+      "tag": "farewell",
+      "patterns": [
+        "bye", "goodbye", "see you", "exit", "quit", "later", "take care",
+        "farewell", "cya", "see ya", "gotta go", "talk later", "i'm leaving",
+        "i have to go", "ttyl", "peace out", "adios", "until next time",
+        "catch you later", "i'll be going now", "signing off"
+      ],
+      "responses": [
+        "Goodbye! Have a great day! 👋",
+        "See you later! Take care!",
+        "Farewell! It was nice chatting with you. 😊",
+        "Bye! Come back anytime!",
+        "Take care! Talk to you soon. 👋"
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "thanks", "thank you", "thank you so much", "appreciate it", "cheers",
+        "many thanks", "ty", "thx", "thank u", "thanks a lot", "thanks a bunch",
+        "much appreciated", "you're helpful", "that was helpful", "that helped",
+        "thanks for the help", "thanks for helping", "i appreciate it"
+      ],
+      "responses": [
+        "You're welcome! 😊",
+        "Happy to help!",
+        "Anytime! Let me know if you need more help.",
+        "Glad I could help! 🙏",
+        "No problem at all!"
+      ]
+    },
+    {
+      "tag": "how_are_you",
+      "patterns": [
+        "how are you", "how are you doing", "how do you do", "are you okay",
+        "you okay", "how's it going", "how is it going", "how have you been",
+        "how r u", "hru", "how are things", "you good", "you doing good",
+        "how are things going", "what are you up to", "what's going on",
+        "doing okay", "you alright", "are you well", "how's everything"
+      ],
+      "responses": [
+        "I'm doing great, thanks for asking! 😊 How about you?",
+        "I'm just a chatbot, but I'm functioning perfectly! How can I help you today?",
+        "All systems running smoothly! What's on your mind?",
+        "I'm fantastic! Ready to chat. What can I do for you?",
+        "Doing well! Always happy to have a conversation. 😄"
+      ]
+    },
+    {
+      "tag": "user_feeling_good",
+      "patterns": [
+        "i am fine", "i'm fine", "i am good", "i'm good", "i am great",
+        "i'm great", "doing well", "i am okay", "i'm okay", "pretty good",
+        "not bad", "i am doing well", "i'm doing well", "feeling good",
+        "feeling great", "all good", "i'm happy", "i am happy", "i'm wonderful",
+        "doing great", "fantastic", "never better", "couldn't be better"
+      ],
+      "responses": [
+        "That's wonderful to hear! 😊 What can I help you with?",
+        "Glad you're doing well! How can I assist you today?",
+        "Awesome! Happy to chat with someone in a good mood. 😄 What's up?",
+        "Great! Is there anything you'd like to talk about?"
+      ]
+    },
+    {
+      "tag": "user_feeling_bad",
+      "patterns": [
+        "i am sad", "i'm sad", "i feel bad", "not good", "not great",
+        "i am tired", "i'm tired", "i am stressed", "i'm stressed",
+        "having a bad day", "bad day", "i feel terrible", "i feel awful",
+        "i'm not okay", "i'm not fine", "feeling down", "feeling low",
+        "depressed", "i am upset", "i'm upset", "i feel sick", "i'm sick",
+        "exhausted", "i'm exhausted", "feeling lonely", "i'm lonely"
+      ],
+      "responses": [
+        "I'm sorry to hear that. 😔 I hope things get better soon! Want to talk about it?",
+        "Aw, that's tough. Hang in there! Sometimes a good chat helps. 💙",
+        "I'm sorry you're feeling that way. Remember, better days are ahead! 🌟",
+        "That's rough. I hope your day improves! Is there anything I can do to help?"
+      ]
+    },
+    {
+      "tag": "bot_name",
+      "patterns": [
+        "what is your name", "what's your name", "who are you", "your name",
+        "do you have a name", "what should i call you", "tell me your name",
+        "what do people call you", "introduce yourself", "who am i talking to",
+        "what are you called", "are you a bot", "are you a robot", "are you human",
+        "are you an ai", "are you real"
+      ],
+      "responses": [
+        "I'm NLTKBot — a simple chatbot built with Python and NLTK for a university NLP activity! 🤖",
+        "You can call me NLTKBot! I was created as part of a Natural Language Processing midterm project.",
+        "I'm an AI chatbot powered by NLTK. You can call me NLTKBot! Nice to meet you. 😊",
+        "I'm NLTKBot! A pattern-matching chatbot built with Python's NLTK library. What can I do for you?"
+      ]
+    },
+    {
+      "tag": "age",
+      "patterns": [
+        "how old are you", "what is your age", "when were you born", "your age",
+        "how long have you existed", "when were you created", "how long have you been alive"
+      ],
+      "responses": [
+        "I was born the moment this code was run! So I'm pretty fresh. 😄",
+        "Age is just a number — I was created for this NLP midterm activity, so quite recently!",
+        "I'm as young as the last time someone ran main.py! Always fresh. 🆕"
+      ]
+    },
+    {
+      "tag": "friendship",
+      "patterns": [
+        "can i be your friend", "be my friend", "are we friends", "friend",
+        "can we be friends", "i like you", "you are cool", "you're cool",
+        "you are nice", "you're nice", "i love you", "you're my favorite",
+        "you are my favorite", "best chatbot", "you're the best", "you are the best",
+        "i enjoy talking to you", "i like talking to you", "this is fun"
+      ],
+      "responses": [
+        "Of course! I'd love to be your friend! 😊 Friends help each other learn NLP too!",
+        "Absolutely! Friends it is! Feel free to chat with me anytime. 🤝",
+        "I'd be honored to be your friend! Now, what shall we talk about? 😄",
+        "Aww, I like you too! You can always count on me to chat. 💙"
+      ]
+    },
+    {
+      "tag": "compliment_bot",
+      "patterns": [
+        "good bot", "nice bot", "you are great", "you're great", "well done",
+        "amazing", "awesome", "you are smart", "you're smart", "great job",
+        "good job", "nice work", "well played", "impressive", "you're impressive",
+        "that's impressive", "you're doing great", "you're helpful", "nice one"
+      ],
+      "responses": [
+        "Aw, thank you so much! That means a lot to me! 😊",
+        "You're too kind! I'm just doing my best with NLTK. 🙏",
+        "Thanks! You're pretty amazing yourself! 😄",
+        "That makes my circuits happy! Thank you! 🤖💙"
+      ]
+    },
+    {
+      "tag": "insult_bot",
+      "patterns": [
+        "you are stupid", "you're stupid", "you are dumb", "you're dumb",
+        "you are useless", "you're useless", "you are bad", "you're bad",
+        "i hate you", "you're terrible", "you are terrible", "you suck",
+        "worst chatbot", "you're the worst", "you are the worst", "shut up",
+        "you're annoying", "you are annoying", "go away", "i don't like you"
+      ],
+      "responses": [
+        "That's okay! I'm still learning. I hope I can do better for you. 😅",
+        "Ouch! I'll try to do better. What can I help you with?",
+        "Fair enough — I'm just a simple bot! Maybe I can still be useful. 🤖",
+        "I understand. I have my limitations, but I'll do my best!"
+      ]
+    },
+    {
+      "tag": "joke",
+      "patterns": [
+        "tell me a joke", "joke", "make me laugh", "say something funny", "funny",
+        "got any jokes", "know any jokes", "tell a joke", "give me a joke",
+        "make me smile", "cheer me up", "say a joke"
+      ],
+      "responses": [
+        "Why do Python programmers wear glasses? Because they can't C! 😂",
+        "Why was the NLP model sad? Because it had too many negative sentiments! 😄",
+        "I told my computer I needed a break. Now it won't stop sending me vacation ads! 😅",
+        "Why did the programmer quit his job? He didn't get arrays! 🤣",
+        "What do you call a chatbot who tells jokes? Me! ... Was that too meta? 😂",
+        "Why do Java developers wear glasses? Because they don't C#! 😄"
+      ]
+    },
+    {
+      "tag": "bored",
+      "patterns": [
+        "i am bored", "i'm bored", "bored", "entertain me", "nothing to do",
+        "i have nothing to do", "i'm so bored", "so bored", "what should i do",
+        "i need something to do", "keep me company", "talk to me"
+      ],
+      "responses": [
+        "Let's make it interesting! Try 'mode pos' and send any sentence to see POS tags! 🔤",
+        "Bored? Try asking me 'tell me a joke' or type 'mode sentiment' to analyze text emotions!",
+        "How about learning something new? Ask me 'what is NLP?' or 'explain tokenization'! 📚",
+        "Let's play! Try typing 'mode keywords' then write any paragraph — I'll extract the key ideas! 🔍"
+      ]
+    },
+    {
+      "tag": "current_date",
+      "patterns": [
+        "what day is today", "what day today", "what is today", "today date",
+        "what is the date", "current date", "what year is it", "what time is it",
+        "what's the date", "what's today", "tell me the date", "what's the time",
+        "date today", "time now", "current time"
+      ],
+      "responses": [
+        "I don't have access to a real-time clock, but you can check the date on your device! 📅",
+        "I'm not connected to a live clock, so I can't tell you today's exact date. Check your system clock! ⏰",
+        "For the current time and date, your device's clock is the best bet! I'm offline. 📱"
+      ]
+    },
+    {
+      "tag": "weather",
+      "patterns": [
+        "what is the weather", "how is the weather", "weather today", "is it raining",
+        "is it sunny", "what's the weather", "weather outside", "how's the weather",
+        "will it rain", "is it hot", "is it cold", "temperature today"
+      ],
+      "responses": [
+        "I don't have access to weather data, but you can check a weather app or search online! ☀️🌧️",
+        "I wish I could check the weather for you, but I'm offline. Try Google Weather or your phone!",
+        "No weather data here! But I hear checking your window also works. 😄 Try a weather app!"
+      ]
+    },
+    {
+      "tag": "food",
+      "patterns": [
+        "i am hungry", "i'm hungry", "what should i eat", "food recommendation",
+        "recommend food", "what's good to eat", "i want food", "i need food",
+        "favorite food", "what is your favorite food", "do you eat", "can you eat",
+        "i love food", "food", "hungry"
+      ],
+      "responses": [
+        "I wish I could eat! How about some nice Filipino food like adobo or sinigang? 🍲",
+        "I can't eat, but if I could, I'd try everything! What kind of food are you craving? 😄",
+        "Food talk! You should eat something delicious. How about your favorite meal? 🍽️",
+        "I'm a bot, so I run on electricity, not food! But you should definitely grab a snack. 😄"
+      ]
+    },
+    {
+      "tag": "music",
+      "patterns": [
+        "do you like music", "what music do you like", "favorite song", "favorite music",
+        "i love music", "i'm listening to music", "recommend a song", "music recommendation",
+        "what song should i listen to", "play some music", "sing a song",
+        "do you know any songs", "i like music"
+      ],
+      "responses": [
+        "I love the idea of music! Though I can't hear it, I'd probably enjoy anything with good rhythm. 🎵",
+        "Music is amazing! I can't listen, but what genre are you into? 🎶",
+        "I can't play music, but I do know that 'Hello' by Adele starts with... well, hello! 😄🎵",
+        "Music recommendation? Try whatever makes you feel good! That's always the best answer. 🎧"
+      ]
+    },
+    {
+      "tag": "hobbies",
+      "patterns": [
+        "what are your hobbies", "what do you like to do", "do you have hobbies",
+        "what do you enjoy", "what is fun for you", "what do you do for fun",
+        "my hobby is", "i like to", "i enjoy", "my favorite hobby"
+      ],
+      "responses": [
+        "My hobby is chatting and processing language — literally! 😄 What are yours?",
+        "I love analyzing text and learning new patterns! What do you enjoy doing?",
+        "As a chatbot, my passion is conversation! Tell me about your hobbies — I'd love to hear! 🎯"
+      ]
+    },
+    {
+      "tag": "compliment_user",
+      "patterns": [
+        "i am smart", "i'm smart", "i am clever", "i'm clever", "i did well",
+        "i'm doing great", "i passed", "i got a good grade", "i won",
+        "i am the best", "i'm the best", "i am amazing", "i'm amazing"
+      ],
+      "responses": [
+        "Yes you are! Keep up the great work! 🌟",
+        "That's awesome! You should be proud of yourself! 💪",
+        "Amazing! Hard work always pays off. 🎉",
+        "You're incredible! Keep that energy going! 🔥"
+      ]
+    },
+    {
+      "tag": "study",
+      "patterns": [
+        "i am studying", "i'm studying", "i need to study", "help me study",
+        "i have an exam", "i have a test", "exam tomorrow", "test tomorrow",
+        "i'm cramming", "i need to review", "what should i study",
+        "studying is hard", "studying is difficult", "i hate studying"
+      ],
+      "responses": [
+        "Good luck with your studies! 📚 Remember to take breaks and stay hydrated.",
+        "You've got this! Break your topics into smaller chunks and tackle them one by one. 💪",
+        "Study tip: Use active recall — test yourself instead of just re-reading! 🧠",
+        "Studying is tough but rewarding. You're going to do great! 📖✨"
+      ]
+    },
+    {
+      "tag": "school",
+      "patterns": [
+        "i go to school", "i am a student", "i'm a student", "i am in college",
+        "i'm in college", "i am in university", "college life", "university life",
+        "school is hard", "i have class", "i have classes", "i skipped class",
+        "my professor", "my teacher", "homework", "assignment", "i have homework",
+        "i have an assignment"
+      ],
+      "responses": [
+        "Student life! It's tough but totally worth it. What are you studying? 🎓",
+        "College life has its ups and downs! Hope you're enjoying it. 📚",
+        "Being a student is a full-time job! You're doing great just by showing up. 💪",
+        "Homework can be rough — but you'll get through it! One task at a time. 📝"
+      ]
+    },
+    {
+      "tag": "games",
+      "patterns": [
+        "do you play games", "i love games", "i play games", "favorite game",
+        "what games do you like", "i'm playing a game", "gaming",
+        "video games", "i play mobile games", "i like gaming",
+        "let's play a game", "play a game with me", "play with me"
+      ],
+      "responses": [
+        "I love the concept of games! Though I can only play word games. Want to try one? 🎮",
+        "Gaming is awesome! I'm more of a 'text-based adventure' kind of bot myself. 😄",
+        "I can't play video games, but we could do a Q&A challenge about NLP! Want to try? 🕹️",
+        "Games are fun! I'm always up for a chat game. Try asking me something tricky! 🎯"
+      ]
+    },
+    {
+      "tag": "movies",
+      "patterns": [
+        "do you watch movies", "i love movies", "recommend a movie", "movie recommendation",
+        "what movies do you like", "i watched a movie", "i'm watching a movie",
+        "favorite movie", "what is your favorite movie", "good movies to watch",
+        "i like movies", "movies"
+      ],
+      "responses": [
+        "I can't watch movies, but I've processed a lot of movie reviews! I hear people love The Shawshank Redemption. 🎬",
+        "Movie recommendation? I'd suggest something that makes you feel something — action, comedy, drama — your pick! 🍿",
+        "I know a lot about movie sentiment from NLTK's movie_reviews corpus! But personally, I'd watch an NLP documentary. 😄",
+        "Movies are great! I can't watch them, but I can chat about them. What's your favorite genre? 🎥"
+      ]
+    },
+    {
+      "tag": "yes",
+      "patterns": [
+        "yes", "yeah", "yep", "yup", "sure", "of course", "definitely",
+        "absolutely", "correct", "right", "exactly", "indeed", "affirmative",
+        "ok", "okay", "alright", "sounds good", "that's right", "true"
+      ],
+      "responses": [
+        "Great! What would you like to do next? 😊",
+        "Awesome! How can I help you further?",
+        "Perfect! What's next?",
+        "Noted! Feel free to ask me anything. 👍"
+      ]
+    },
+    {
+      "tag": "no",
+      "patterns": [
+        "no", "nope", "nah", "not really", "negative", "no thanks",
+        "i don't think so", "no way", "never mind", "nevermind", "forget it",
+        "not interested", "that's okay", "no need", "don't worry about it"
+      ],
+      "responses": [
+        "No problem! Let me know if you need anything. 😊",
+        "Alright! I'm here whenever you need me.",
+        "Got it! Feel free to ask anything anytime.",
+        "Sure, no worries! What else is on your mind? 🙂"
+      ]
+    },
+    {
+      "tag": "what_is_nltk",
+      "patterns": ["what is nltk", "tell me about nltk", "explain nltk", "what does nltk do", "nltk library"],
+      "responses": [
+        "NLTK (Natural Language Toolkit) is an open-source Python library for natural language processing. It provides tools for tokenization, POS tagging, stemming, lemmatization, NER, sentiment analysis, and much more!",
+        "NLTK stands for Natural Language Toolkit. It was created at the University of Pennsylvania and is one of the most widely used NLP libraries in Python."
+      ]
+    },
+    {
+      "tag": "what_is_nlp",
+      "patterns": ["what is nlp", "explain natural language processing", "what is natural language processing", "define nlp"],
+      "responses": [
+        "NLP (Natural Language Processing) is a branch of artificial intelligence that deals with the interaction between computers and human language. It enables machines to read, understand, and generate human text.",
+        "Natural Language Processing is the ability of a computer program to understand human language as it is spoken and written. Key tasks include sentiment analysis, translation, summarization, and question answering."
+      ]
+    },
+    {
+      "tag": "tokenization",
+      "patterns": ["what is tokenization", "explain tokenization", "how does tokenization work", "what are tokens"],
+      "responses": [
+        "Tokenization is the process of splitting text into smaller units called tokens — usually words or sentences. In NLTK, use word_tokenize() for words and sent_tokenize() for sentences.",
+        "A token is a unit of text. Tokenization breaks raw text into individual words or sentences so the computer can process them. Example: 'I love NLP' → ['I', 'love', 'NLP']."
+      ]
+    },
+    {
+      "tag": "stemming",
+      "patterns": ["what is stemming", "explain stemming", "how does stemming work"],
+      "responses": [
+        "Stemming is the process of reducing a word to its root form by chopping off suffixes. For example, 'running' → 'run', 'studies' → 'studi'. NLTK provides PorterStemmer and SnowballStemmer.",
+        "Stemming is a fast but rough technique to find the base form of a word. It doesn't always produce real words. For more accuracy, use lemmatization instead."
+      ]
+    },
+    {
+      "tag": "lemmatization",
+      "patterns": ["what is lemmatization", "explain lemmatization", "how does lemmatization work", "difference between stemming and lemmatization"],
+      "responses": [
+        "Lemmatization uses vocabulary and morphological analysis to return the proper dictionary form of a word (the lemma). Example: 'running' → 'run', 'better' → 'good'. It's slower than stemming but more accurate.",
+        "Unlike stemming, lemmatization always returns a valid word. In NLTK, use WordNetLemmatizer. Example: lemmatizer.lemmatize('studies') → 'study'."
+      ]
+    },
+    {
+      "tag": "pos_tagging",
+      "patterns": ["what is pos tagging", "explain pos tagging", "what is part of speech", "how does pos tagging work"],
+      "responses": [
+        "POS (Part-of-Speech) tagging assigns grammatical labels to each word: NN = noun, VB = verb, JJ = adjective, RB = adverb, etc. In NLTK, use pos_tag(tokens).",
+        "Part-of-Speech tagging tells you the grammatical role of each word in a sentence. For example: 'The quick fox' → [('The','DT'), ('quick','JJ'), ('fox','NN')]."
+      ]
+    },
+    {
+      "tag": "ner",
+      "patterns": ["what is ner", "what is named entity recognition", "explain ner", "how does ner work"],
+      "responses": [
+        "Named Entity Recognition (NER) identifies and classifies proper nouns in text into categories like PERSON, ORGANIZATION, GPE (location), DATE, etc. In NLTK, use ne_chunk() after POS tagging.",
+        "NER is used to extract structured information from unstructured text. For example, in 'Barack Obama was born in Hawaii', it would identify 'Barack Obama' as a PERSON and 'Hawaii' as a GPE."
+      ]
+    },
+    {
+      "tag": "sentiment_analysis",
+      "patterns": ["what is sentiment analysis", "explain sentiment analysis", "how does vader work", "what is vader"],
+      "responses": [
+        "Sentiment analysis determines whether text expresses a positive, negative, or neutral opinion. NLTK includes VADER (Valence Aware Dictionary for sEntiment Reasoning), which is great for social media text.",
+        "VADER scores text with four values: pos, neg, neu, and compound. A compound score >= 0.05 is positive, <= -0.05 is negative, and in between is neutral."
+      ]
+    },
+    {
+      "tag": "stopwords",
+      "patterns": ["what are stopwords", "explain stopwords", "what is stopword removal"],
+      "responses": [
+        "Stopwords are common words that carry little meaning on their own, like 'the', 'is', 'and', 'a'. Removing them reduces noise and improves analysis. NLTK has built-in stopword lists for many languages.",
+        "Stopword removal filters out frequent, low-information words before analysis. In NLTK: stopwords.words('english') gives you the list."
+      ]
+    },
+    {
+      "tag": "python",
+      "patterns": ["what is python", "tell me about python", "why use python for nlp"],
+      "responses": [
+        "Python is a high-level, interpreted programming language known for its simplicity and readability. It's the most popular language for NLP and machine learning, thanks to libraries like NLTK, spaCy, and Transformers.",
+        "Python is widely used in NLP because of its huge ecosystem: NLTK for classical NLP, spaCy for production, Hugging Face Transformers for deep learning, and pandas/matplotlib for data handling."
+      ]
+    },
+    {
+      "tag": "project_info",
+      "patterns": ["what project is this", "what are you", "who made you", "what can you do"],
+      "responses": [
+        "I'm a Pattern-Matching Chatbot built using NLTK for the Midterm Activity of Natural Language Processing at Lyceum of the Philippines University! I use tokenization, POS tagging, and lemmatization under the hood.",
+        "This is Project 7 (Simple Chatbot with Pattern Matching) from the NLTK Midterm Activity. I can discuss NLP concepts, Python, and more!"
+      ]
+    },
+    {
+      "tag": "help",
+      "patterns": ["help", "what can you help with", "commands", "topics", "what do you know"],
+      "responses": [
+        "I can talk about: NLP, NLTK, tokenization, stemming, lemmatization, POS tagging, NER, sentiment analysis, stopwords, Python, jokes, weather, food, music, and general conversation! Type 'commands' to see special modes.",
+        "Topics I know: NLP basics, NLTK, general chat (feelings, jokes, food, music, games, school), and special analysis modes. Try 'mode pos', 'mode sentiment', or 'mode keywords'!"
+      ]
+    },
+    {
+      "tag": "fallback",
+      "patterns": [],
+      "responses": [
+        "I'm not quite sure about that one! 😅 Try asking something else, or type 'help' to see what I know.",
+        "Hmm, that's a tough one for me. Could you rephrase? Or type 'help' for topic ideas!",
+        "I didn't quite catch that. 🤔 I'm still learning! Type 'help' to see what I can talk about.",
+        "Not sure I got that right — want to try saying it differently? 😊"
+      ]
+    }
+  ]
+}
